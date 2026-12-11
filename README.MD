@@ -1,4 +1,4 @@
-Marjuli Caldera
-Anthony Valladares
-Jiosiel Oviol
-Manuel Gonzalez
+Marjuli Caldera; 
+Anthony Valladares; 
+Jiosiel Oviol; 
+Manuel Gonzalez; 
