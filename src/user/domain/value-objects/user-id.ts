@@ -1,4 +1,4 @@
-import { ManagerError } from "../../../../common/errors/manager.error";
+import { ManagerError } from "../../../common/errors/manager.error";
 
 ManagerError
 

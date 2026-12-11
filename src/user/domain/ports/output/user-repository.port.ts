@@ -3,7 +3,7 @@ import { UpdateUserCommand } from "../../commands/update-user.command";
 import { UserId } from "../../value-objects/user-id";
 import { User } from '../../value-objects/user';
 import { UserEmail } from "../../value-objects/user-email";
-import { PaginationDto } from "../../../../../common/dtos/pagination.dto";
+import { PaginationDto } from "../../../../common/dtos/pagination.dto";
 
 
 
